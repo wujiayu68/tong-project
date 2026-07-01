@@ -1,7 +1,8 @@
-function ret=gf_dis(a,b)
-ret=0;
-a_temp=de2bi(gf2num(a),3);
-b_temp=de2bi(gf2num(b),3);
-temp=a_temp+b_temp;
-temp=mod(temp,2);
-ret=sum(temp);
+function ret = gf_dis(a, b)
+% 计算 GF(8) 中两个元素 a 和 b 的汉明距离（0 或 1）
+% 若元素相等返回 0，否则返回 1
+ret = 0;
+if a ~= b
+    ret = 1;
+end
+end
